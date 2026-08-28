@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(getent hosts:*)",
+      "Read(//home/r2d2/ProjectWork/Tool-call-agent/**)",
+      "Bash(dig +short scanme.nmap.org)",
+      "Read(//home/r2d2/.openclaude/projects/**)",
+      "Read(//home/r2d2/.openclaude/**)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "knowledge",
+    "pentest"
+  ]
+}

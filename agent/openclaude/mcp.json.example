@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "knowledge": {
+      "command": "/home/r2d2/ProjectWork/Tool-call-agent/agent/scripts/run-knowledge-mcp.sh",
+      "args": []
+    },
+    "pentest": {
+      "command": "/home/r2d2/ProjectWork/Tool-call-agent/agent/scripts/run-pentest-mcp.sh",
+      "args": [],
+      "_comment": "DMontgomery40/pentest-mcp via absolute wrapper (nvm-safe after reboot)"
+    }
+  }
+}

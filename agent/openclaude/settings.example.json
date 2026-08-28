@@ -1,0 +1,22 @@
+{
+  "provider": "ollama",
+  "model": "ornith:35b",
+  "baseUrl": "REPLACE_WITH_REMOTE_OLLAMA_OPENAI_BASE_URL",
+  "comment": "Copy fields into ~/.openclaude.json providerProfiles or use /provider. Prefer env from .env via agent/scripts/launch.sh",
+  "agentModels": {
+    "parse": { "model": "gpt-oss:20b" },
+    "reason": { "model": "ornith:35b" },
+    "generate": { "model": "ornith:35b" }
+  },
+  "smartRouting": {
+    "enabled": true,
+    "simpleModel": "parse",
+    "strongModel": "reason"
+  },
+  "agentRouting": {
+    "Explore": "parse",
+    "Plan": "reason",
+    "verification": "reason"
+  },
+  "numCtx": 65536
+}

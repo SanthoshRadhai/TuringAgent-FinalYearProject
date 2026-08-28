@@ -1,0 +1,18 @@
+{
+  "model": "ornith:35b",
+  "provider": "ollama",
+  "effort": "high",
+  "enableAllProjectMcpServers": true,
+  "env": {
+    "OPENCLAUDE_OLLAMA_NUM_CTX": "65536",
+    "TOOLCALL_HOME": "${HOME}/.toolcall",
+    "FRAMEVIEW_HOME": "${HOME}/.frameview",
+    "ENABLE_TOOL_SEARCH": "false"
+  },
+  "permissions": {
+    "defaultMode": "default",
+    "ask": [
+      "mcp__pentest__*"
+    ]
+  }
+}

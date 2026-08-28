@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tool-call-agent"
+version = "0.2.0"
+description = "FrameView + LLM-agnostic knowledge/pentest MCP hub"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "typer>=0.12.0",
+    "rich>=13.0.0",
+    "textual>=1.0.0",
+    "pyyaml>=6.0",
+    "tomli>=2.0.0; python_version < '3.11'",
+    "tomli-w>=1.0.0",
+    "mcp>=1.28.0",
+    "httpx>=0.27.0",
+    "bashlex>=0.18",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+frameview = "frameview.cli.app:app"
+toolcall = "toolcall.cli.app:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["frameview", "toolcall"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
